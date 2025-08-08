@@ -1,0 +1,13 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Example Task",
+      "description": "This is a sample task",
+      "priority": "high",
+      "status": "todo",
+      "completed": false,
+      "createdAt": "2025-08-05T09:00:00.000Z"
+    }
+  ]
+}
